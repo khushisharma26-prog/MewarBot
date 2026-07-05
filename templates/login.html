@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MewarBot – Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --maroon: #8B1A1A;
+    --maroon-dark: #6B1313;
+    --maroon-light: #A52A2A;
+    --gold: #C9A84C;
+    --gold-light: #E8C96A;
+    --cream: #FDF8F0;
+    --text: #1a1a1a;
+    --text-muted: #6b7280;
+    --border: #e5e7eb;
+    --white: #ffffff;
+    --shadow: 0 20px 60px rgba(139,26,26,0.12);
+  }
+
+  body {
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #8B1A1A 0%, #4a0e0e 50%, #2d0808 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(ellipse at center, rgba(201,168,76,0.08) 0%, transparent 60%);
+    animation: pulse 8s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.5; }
+    50% { transform: scale(1.1); opacity: 1; }
+  }
+
+  .card {
+    background: var(--white);
+    border-radius: 24px;
+    padding: 48px 44px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: var(--shadow);
+    position: relative;
+    z-index: 1;
+  }
+
+  .logo-area {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+
+ .logo-circle{
+    width:90px;
+    height:90px;
+    margin:0 auto 16px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:20px;
+    overflow:hidden;
+    background:#fff;
+    box-shadow:0 8px 24px rgba(139,26,26,0.25);
+}
+
+.logo-circle img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+  .logo-circle svg { width: 40px; height: 40px; }
+
+  .logo-area h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--maroon);
+    letter-spacing: -0.5px;
+  }
+
+  .logo-area p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 28px;
+  }
+
+  .form-group {
+    margin-bottom: 18px;
+  }
+
+  label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+
+  input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--text);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    background: #fafafa;
+    outline: none;
+  }
+
+  input:focus {
+    border-color: var(--maroon);
+    box-shadow: 0 0 0 3px rgba(139,26,26,0.1);
+    background: var(--white);
+  }
+
+  .btn {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, var(--maroon), var(--maroon-dark));
+    color: var(--white);
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.15s;
+    margin-top: 8px;
+    letter-spacing: 0.3px;
+  }
+
+  .btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(139,26,26,0.35);
+  }
+
+  .btn:active { transform: translateY(0); }
+
+  .error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #dc2626;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+
+  .footer-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .footer-link a {
+    color: var(--maroon);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .footer-link a:hover { text-decoration: underline; }
+
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 24px 0;
+  }
+
+  .info-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #FFF8E8;
+    border: 1px solid #F0D99A;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 12px;
+    color: #92610a;
+    margin-top: 20px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="logo-area">
+    <div class="logo-circle">
+    <img src="{{ url_for('static', filename='images/Mewar-logo.png') }}" alt="MewarBot Logo">
+   </div>
+    <h1>MewarBot</h1>
+    <p>Mewar University Assistant</p>
+  </div>
+
+  <h2>Welcome back</h2>
+  <p class="subtitle">Sign in to continue chatting with MewarBot</p>
+
+  {% if error %}
+  <div class="error">⚠️ {{ error }}</div>
+  {% endif %}
+
+  <form method="POST">
+    <div class="form-group">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" placeholder="Enter your username" required autocomplete="username">
+    </div>
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter your password" required autocomplete="current-password">
+    </div>
+    <button type="submit" class="btn">Sign In →</button>
+  </form>
+
+  <div class="footer-link">
+    Don't have an account? <a href="/signup">Create one</a>
+  </div>
+
+  <div class="info-bar">
+    🎓 Mewar University, Chittorgarh, Rajasthan · Est. 2009
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+{
+  "university": {
+    "name": "Mewar University",
+    "established": 2009,
+    "location": "NH-48, Gangarar, Chittorgarh, Rajasthan 312901",
+    "phone": "1800 121 8086",
+    "website": "https://www.mewaruniversity.org",
+    "type": "State Private Autonomous University",
+    "chairman": "Dr. Ashok Kumar Gadiya",
+    "hours": "Monday to Saturday, 9:00 AM to 4:00 PM",
+    "email": "info@mewaruniversity.org",
+    "social": {
+      "facebook": "https://www.facebook.com/mewaruniversity/",
+      "instagram": "https://www.instagram.com/universitymewar",
+      "twitter": "https://twitter.com/universitymewar",
+      "linkedin": "https://www.linkedin.com/in/mewaruniversity/",
+      "youtube": "https://youtu.be/jrSSBrfuQTo"
+    }
+  },
+  "hostel": {
+    "national_fee": 120000,
+    "international_fee": 3000,
+    "mess_veg": 125000,
+    "mess_nonveg": 170000,
+    "mess_timings": "Breakfast: 7:30 AM - 9:00 AM | Lunch: 12:30 PM - 2:00 PM | Dinner: 7:30 PM - 9:00 PM",
+    "amenities": ["Furnished rooms", "Wi-Fi", "24/7 Security", "Water Supply", "Separate Boys & Girls Hostels"]
+  },
+  "courses": {
+    "Faculty of Engineering & Technology": [
+      {"name": "B.Tech.", "duration": "4 years", "national_fee": 170000, "international_fee": 3000},
+      {"name": "M.Tech.", "duration": "2 years", "national_fee": 110000, "international_fee": 2500},
+      {"name": "Diploma (Engineering)", "duration": "3 years", "national_fee": 65000, "international_fee": 1500}
+    ],
+    "Faculty of Management & Commerce": [
+      {"name": "MBA", "duration": "2 years", "national_fee": 95000, "international_fee": 1800},
+      {"name": "BBA", "duration": "3 years", "national_fee": 75000, "international_fee": 1500},
+      {"name": "BBA+MBA", "duration": "5 years", "national_fee": 85000, "international_fee": 1700},
+      {"name": "B.Com", "duration": "3 years", "national_fee": 55000, "international_fee": 1200},
+      {"name": "M.Com", "duration": "2 years", "national_fee": 60000, "international_fee": 1300}
+    ],
+    "Faculty of Science & Technology": [
+      {"name": "B.Sc.", "duration": "3 years", "national_fee": 60000, "international_fee": 1200},
+      {"name": "M.Sc.", "duration": "2 years", "national_fee": 80000, "international_fee": 1600}
+    ],
+    "Faculty of Agriculture & Veterinary Science": [
+      {"name": "B.Sc. Agriculture", "duration": "4 years", "national_fee": 95000, "international_fee": 2000}
+    ],
+    "Faculty of Pharmaceutical Sciences": [
+      {"name": "B.Pharma", "duration": "4 years", "national_fee": 100000, "international_fee": 2200},
+      {"name": "M.Pharma", "duration": "2 years", "national_fee": 110000, "international_fee": 2400},
+      {"name": "D.Pharma", "duration": "2 years", "national_fee": 70000, "international_fee": 1600}
+    ],
+    "Faculty of Computer Science & System Studies": [
+      {"name": "BCA", "duration": "3 years", "national_fee": 65000, "international_fee": 1400},
+      {"name": "MCA", "duration": "2 years", "national_fee": 80000, "international_fee": 1700}
+    ],
+    "Faculty of Humanities, Social Sciences & Fine Arts": [
+      {"name": "B.A.", "duration": "3 years", "national_fee": 45000, "international_fee": 1000},
+      {"name": "M.A.", "duration": "2 years", "national_fee": 50000, "international_fee": 1100},
+      {"name": "MSW", "duration": "2 years", "national_fee": 55000, "international_fee": 1200}
+    ],
+    "Faculty of Legal Studies": [
+      {"name": "LLB", "duration": "3 years", "national_fee": 75000, "international_fee": 1500},
+      {"name": "LLM", "duration": "1 year", "national_fee": 70000, "international_fee": 1400}
+    ],
+    "Faculty of Education & Psychology": [
+      {"name": "B.Ed.", "duration": "2 years", "national_fee": 65000, "international_fee": 1400},
+      {"name": "M.Ed.", "duration": "2 years", "national_fee": 70000, "international_fee": 1500}
+    ],
+    "Faculty of Allied and Healthcare Sciences": [
+      {"name": "B.Sc. Nursing", "duration": "4 years", "national_fee": 110000, "international_fee": 2300},
+      {"name": "GNM", "duration": "3 years", "national_fee": 90000, "international_fee": 1900}
+    ]
+  },
+  "facilities": {
+    "sports": ["Cricket", "Football", "Volleyball", "Badminton", "Basketball", "Gymnasium", "Athletics Track"],
+    "campus": ["Central Library", "University Hospital", "Solar Power Plant", "Green Landscaping", "Herbal Park", "Rainwater Harvesting", "Wi-Fi Campus"],
+    "library": "The Mewar Library has thousands of books, research papers, digital resources, and e-journals for every department.",
+    "hospital": "Mewar University Hospital is available on campus for students and staff.",
+    "placement": "The Training & Placement Cell connects students with top recruiters. Visit: http://www.mewaruniversity.org/pages/Training_and_Placement.aspx"
+  },
+  "admissions": {
+    "process": "Apply online at https://muenquiry.mewaruniversity.edu.in/ or visit the campus.",
+    "cuet": "CUET 2026 admissions are open. Visit https://www.mewaruniversity.org/pages/cuet.aspx",
+    "scholarship": "Scholarships available at https://scholarship.mewaruniversity.org/",
+    "documents": ["10th Marksheet", "12th Marksheet", "Transfer Certificate", "Migration Certificate", "Passport size photos", "ID Proof"]
+  }
+}
